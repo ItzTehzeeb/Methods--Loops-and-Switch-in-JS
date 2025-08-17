@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h1>Loop in JavaScript</h1>
+    <p id="demo"></p>
+</body>
+<script>
+    var football_clubs = ["Barcelona", "Real Madrid", "Manchester United", "Bayern Munich", "Juventus"];
+    var i;
+    var text = "";
+    for (i = 0; i < football_clubs.length; i++) {
+        text += football_clubs[i] + "<br>";
+    }
+    document.getElementById("demo").innerHTML = text;
+</script>
+
+</html>
